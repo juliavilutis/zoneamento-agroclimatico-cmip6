@@ -1,0 +1,5 @@
+metrica,metodo,n,vies,erro_abs_medio,RMSE,r
+porcoes de frio,"anomalia diária AR(1), phi = 0.69",162,-2.35,4.49,9.69,0.89
+horas de frio,"anomalia diária AR(1), phi = 0.69",162,3.1,60.27,107.08,0.79
+porcoes de frio,anomalia diária independente (phi = 0),162,-3.91,4.91,10.46,0.88
+horas de frio,anomalia diária independente (phi = 0),162,5.05,60.51,106.38,0.79
