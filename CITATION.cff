@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code and data for: Can low-chill cultivars bring temperate nut crops and hops to Brazil? Climatic limits under current and future climates"
+version: 1.1.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/juliavilutis/zoneamento-agroclimatico-cmip6"
+type: software
+authors:
+  - family-names: Bronzeri
+    given-names: Julia Vilutis
+    orcid: "https://orcid.org/0009-0002-0985-3184"
+    affiliation: "Universidade Federal de São Carlos (UFSCar)"
+  - family-names: Nassif
+    given-names: Daniel Silveira Pinto
+    affiliation: "Universidade Federal de São Carlos (UFSCar)"
+  - family-names: Gazzola
+    given-names: Jonathan
+    affiliation: "Universidade Federal de São Carlos (UFSCar)"
+keywords:
+  - climate envelope
+  - crop suitability
+  - chilling hours
+  - chill portions
+  - low-chill cultivars
+  - CMIP6
+  - Brazil

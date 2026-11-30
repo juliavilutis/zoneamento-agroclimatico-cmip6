@@ -1,0 +1,13 @@
+numpy
+pandas
+xarray
+netCDF4
+h5netcdf
+cftime
+numba
+scipy
+rasterio
+geopandas
+matplotlib
+pillow
+requests
